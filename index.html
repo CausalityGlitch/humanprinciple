@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-mode="kid" data-motion="full">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="《人的原理：一个会长大的心智网络》——让孩子也能看懂人类心理与生理的可交互神经网络科普世界：自由实验室、经典实验课、养育场景与成长剧本、知识地图、人脑×大模型对照。">
+  <meta name="theme-color" content="#FBF6EE">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <title>人的原理 · 一个会长大的心智网络</title>
+  <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-inner">
+      <a class="brand" href="#/home" aria-label="人的原理 首页">
+        <img src="assets/favicon.svg" alt="" width="42" height="42">
+        <span class="brand-text">
+          <span class="brand-name">人的原理</span>
+          <span class="brand-sub">A MIND THAT GROWS</span>
+        </span>
+      </a>
+
+      <nav class="app-nav" aria-label="主导航">
+        <ul>
+          <li><a class="nav-link" href="#/home"><span class="nav-glyph">首</span>首页</a></li>
+          <li><a class="nav-link" href="#/lab"><span class="nav-glyph">脑</span>心智实验室</a></li>
+          <li><a class="nav-link" href="#/experiments"><span class="nav-glyph">典</span>经典实验课</a></li>
+          <li><a class="nav-link" href="#/growth"><span class="nav-glyph">育</span>成长剧本</a></li>
+          <li><a class="nav-link" href="#/map"><span class="nav-glyph">图</span>知识地图</a></li>
+          <li><a class="nav-link" href="#/human-llm"><span class="nav-glyph">模</span>人脑×大模型</a></li>
+          <li><a class="nav-link" href="#/about"><span class="nav-glyph">于</span>关于</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <div class="depth-switch" role="group" aria-label="讲解深度切换">
+          <button type="button" class="seg-btn" data-mode-set="kid" aria-pressed="true">小朋友</button>
+          <button type="button" class="seg-btn" data-mode-set="pro" aria-pressed="false">进阶</button>
+        </div>
+        <button type="button" class="seg-btn motion-toggle" data-motion-toggle aria-pressed="false" title="减少动画（关闭脉冲粒子与过渡动效）">减少动画</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <div id="view-root" aria-live="polite"></div>
+  </main>
+
+  <footer class="app-footer">
+    <div class="footer-inner">
+      <span>《人的原理：一个会长大的心智网络》 · 一个可以亲手养大的科普模型</span>
+      <span class="spacer"></span>
+      <nav class="footer-links" aria-label="页脚链接">
+        <a href="#/about">科学口径与边界</a>
+        <a href="tests/selftest.html" target="_blank" rel="noopener">引擎自测</a>
+        <a href="#/map">知识地图</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- 无头遍历自检结果挂载点（正常浏览时为空且不可见） -->
+  <pre id="json" style="display:none"></pre>
+
+  <!-- ============ 核心：零依赖经典脚本，严格按依赖顺序加载（支持 file:// 直开） ============ -->
+  <script src="js/core/rng.js"></script>
+  <script src="js/data/neuro-data.js"></script>
+  <script src="js/core/network.js"></script>
+  <script src="js/core/profile.js"></script>
+  <script src="js/core/simulator.js"></script>
+  <script src="js/core/storage.js"></script>
+  <script src="js/data/learn-data.js"></script>
+  <script src="js/data/scenarios-data.js"></script>
+  <script src="js/data/knowledge-data.js"></script>
+  <script src="js/viz/charts.js"></script>
+  <script src="js/viz/network-view.js"></script>
+  <script src="js/viz/knowledge-view.js"></script>
+  <script src="js/viz/scene-art.js"></script>
+  <script src="js/ui/components.js"></script>
+  <script src="js/ui/router.js"></script>
+  <script src="js/ui/onboarding.js"></script>
+  <script src="js/views/home.js"></script>
+  <script src="js/views/lab.js"></script>
+  <script src="js/views/experiments.js"></script>
+  <script src="js/views/growth.js"></script>
+  <script src="js/views/map.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
